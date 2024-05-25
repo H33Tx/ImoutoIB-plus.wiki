@@ -2,6 +2,8 @@
 
 ## Permissions
 
+_We are thinking about adding a simple "visibility" option instead of all this chaos. What do you think would work best? Let us know via Discord._
+
 ### Categories
 
 - **USER_ONLY** = **USERS** and **STAFF** can see its **BOARDS**, **USERS** and **STAFF** can **POST**
